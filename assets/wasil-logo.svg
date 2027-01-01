@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="WASIL | واصل Logo">
+  <defs>
+    <linearGradient id="wasilBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#146368"/>
+      <stop offset="52%" stop-color="#0B3B3F"/>
+      <stop offset="100%" stop-color="#051E21"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE08A" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#F5B942" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F5B942" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderShine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3FB8BE" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#165C61" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F5B942" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Luxury Squircle Background -->
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#wasilBg)"/>
+  <rect x="13.5" y="13.5" width="229" height="229" rx="52.5" fill="none" stroke="url(#borderShine)" stroke-width="3"/>
+
+  <!-- Subtle Inner Ambient Ring -->
+  <circle cx="128" cy="128" r="88" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="2"/>
+
+  <!-- Arabic Waw (و) Flowing Into a Directional Download Arrow -->
+  <path d="M 148 118
+           C 122 118, 108 100, 108 82
+           C 108 62, 124 48, 144 48
+           C 166 48, 180 65, 180 90
+           C 180 130, 152 162, 112 178
+           L 78 190"
+        fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Arrowhead at the End of the Waw Tail -->
+  <path d="M 76 164 L 70 194 L 100 198"
+        fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Glowing Golden Arrival Dot -->
+  <circle cx="192" cy="56" r="26" fill="url(#goldGlow)"/>
+  <circle cx="192" cy="56" r="10.5" fill="#F5B942"/>
+  <circle cx="189" cy="53" r="3.2" fill="#FFF6D6"/>
+</svg>
